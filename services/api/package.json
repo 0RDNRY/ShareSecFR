@@ -13,7 +13,7 @@
     "@secureshare/server-common": "2.0.0",
     "argon2": "^0.45.2",
     "express": "^5.2.1",
-    "jose": "^6.2.18",
+    "jose": "^6.3.0",
     "mongoose": "^9.6.0",
     "swagger-ui-dist": "^5.36.0",
     "zod": "^4.3.6"
