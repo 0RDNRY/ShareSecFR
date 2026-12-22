@@ -11,7 +11,7 @@
   "dependencies": {
     "@secureshare/crypto": "2.0.0",
     "@secureshare/server-common": "2.0.0",
-    "argon2": "^0.45.2",
+    "argon2": "^0.45.3",
     "express": "^5.2.1",
     "jose": "^6.2.18",
     "mongoose": "^9.6.0",
